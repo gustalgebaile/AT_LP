@@ -1,4 +1,6 @@
 package Exe5;
 
-public class a {
+public interface NotificationChannel {
+    void send(String message);
 }
+
